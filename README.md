@@ -19,3 +19,9 @@ Minha lista de tarefas que **não esquece nada**. Dá F5 à vontade: as tarefas 
 - [Vite](https://vitejs.dev/)
 - [Back4App](https://www.back4app.com/) (banco de dados via API REST)
 - [Vercel](https://vercel.com/) (publicação)
+
+## 🚀 Como rodar
+
+1. `npm install`
+2. Copie o `.env.example` para `.env` e preencha `VITE_APP_ID` e `VITE_REST_KEY` com as chaves do Back4App
+3. `npm run dev`
