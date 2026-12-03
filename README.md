@@ -1,16 +1,21 @@
-# React + Vite
+# 📝 Lista de Tarefas · React + Back4App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Minha lista de tarefas que **não esquece nada**. Dá F5 à vontade: as tarefas continuam aí, porque ficam guardadas na nuvem e não só na memória do navegador. ☁️
 
-Currently, two official plugins are available:
+🔗 **Veja funcionando:** (https://rafasreact.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ O que ela faz
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 📥 **Carrega** as tarefas do Back4App assim que a página abre (GET)
+- ➕ **Adiciona** uma tarefa nova e salva na nuvem (POST)
+- 🗑️ **Exclui** a tarefa da tela e do banco de dados (DELETE)
+- 🔄 **Persiste** tudo: recarregou a página, a lista continua lá
 
-## Expanding the Oxlint configuration
+## 🛠️ Feito com
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- [React](https://react.dev/) (`useState` e `useEffect`)
+- [Vite](https://vitejs.dev/)
+- [Back4App](https://www.back4app.com/) (banco de dados via API REST)
+- [Vercel](https://vercel.com/) (publicação)
